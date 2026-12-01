@@ -1,8 +1,8 @@
 {
   "ok": true,
   "configured": true,
-  "productCount": 56,
-  "searchCount": 7,
+  "productCount": 64,
+  "searchCount": 8,
   "searches": [
     {
       "intent": "travel",
@@ -26,20 +26,25 @@
     },
     {
       "intent": "travel",
-      "keyword": "단풍 여행 준비물",
+      "keyword": "겨울 여행 준비물",
       "count": 8
     },
     {
       "intent": "travel",
-      "keyword": "바람막이",
+      "keyword": "핫팩",
       "count": 8
     },
     {
       "intent": "travel",
-      "keyword": "등산 가방",
+      "keyword": "보온병",
+      "count": 8
+    },
+    {
+      "intent": "travel",
+      "keyword": "방한 장갑",
       "count": 8
     }
   ],
   "errors": [],
-  "updatedAt": "2026-11-30T01:35:57.131Z"
+  "updatedAt": "2026-12-01T09:03:28.917Z"
 }
