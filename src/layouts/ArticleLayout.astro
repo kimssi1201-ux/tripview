@@ -3,6 +3,7 @@ import ArticleMeta from "../components/ArticleMeta.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import ShareToolbar from "../components/ShareToolbar.astro";
 import BaseLayout from "./BaseLayout.astro";
+import MediaFrame from "../components/MediaFrame.astro";
 import { imageAlternativeSources } from "../lib/image-sources.mjs";
 import {
   allPosts,
@@ -108,6 +109,9 @@ const sideNavLinks = rawSideNavLinks.filter((item) => {
         </header>
         <ShareToolbar post={post} />
         <article class="content" data-tripview-article>
+          {hero?.src && !hero.src.includes("tripview-thumbnail-fallback") && (
+            <MediaFrame asset={hero} post={post} caption eager className="cover-figure article-cover-photo" ratio="16 / 10" mode="contain" />
+          )}
           <slot />
         </article>
       </div>
