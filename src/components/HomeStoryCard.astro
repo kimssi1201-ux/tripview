@@ -22,7 +22,7 @@ const label = [articleCategoryLabel(post), compactRegion(post?.region)].filter(B
 ---
 
 <a class:list={["home-story-card", `is-${variant}`, className]} href={`/${post.slug}/`}>
-  {asset?.src && <MediaFrame asset={asset} post={post} caption={false} eager={eager} ratio={ratio} mode={imageMode(asset)} />}
+  {asset?.src && <MediaFrame asset={asset} post={post} caption={false} eager={eager} loadImmediately ratio={ratio} mode={imageMode(asset)} />}
   <span class="home-story-body">
     {label && <span class="home-story-label">{label}</span>}
     <strong>{postTitle(post)}</strong>
