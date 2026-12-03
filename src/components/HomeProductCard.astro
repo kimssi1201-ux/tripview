@@ -23,7 +23,7 @@ const mediaAsset = asset ? {
 ---
 
 {AFFILIATE_DISPLAY_ENABLED && <a class:list={["home-product-card", `is-${variant}`]} href={href} target="_blank" rel="sponsored nofollow noopener">
-  {mediaAsset && <MediaFrame asset={mediaAsset} caption={false} ratio={variant === "featured" ? "4 / 3" : "16 / 10"} />}
+  {mediaAsset && <MediaFrame asset={mediaAsset} caption={false} loadImmediately ratio={variant === "featured" ? "4 / 3" : "16 / 10"} />}
   <span class="home-product-body">
     <span class="home-story-label">{label}</span>
     <strong>{title}</strong>

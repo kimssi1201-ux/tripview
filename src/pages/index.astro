@@ -20,7 +20,7 @@ const ogImage = lead ? homepageImageAsset(lead)?.src : "";
 const topStorySlugs = new Set([...data.topLeadPosts, ...data.topSmallPosts].map((post) => post.slug));
 const latestSidebarPosts = (data.latestSidebarPosts || data.latestPosts || [])
   .filter((post) => post?.slug && !topStorySlugs.has(post.slug))
-  .slice(0, 9);
+  .slice(0, 6);
 const latestMeta = (post) => [articleCategoryLabel(post), compactRegion(post.region), postDate(post)].filter(Boolean).join(" · ");
 ---
 
@@ -61,7 +61,8 @@ const latestMeta = (post) => [articleCategoryLabel(post), compactRegion(post.reg
                           alt={imageAlt(asset, post)}
                           width={asset.width || 120}
                           height={asset.height || 84}
-                          loading="lazy"
+                          loading="eager"
+                          fetchpriority="low"
                           decoding="async"
                           data-tripview-fallback="/assets/tripview-thumbnail-fallback.svg"
                           data-tripview-alternates={JSON.stringify(imageAlternativeSources(asset, post))}
