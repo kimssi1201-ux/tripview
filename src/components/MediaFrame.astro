@@ -7,6 +7,7 @@ const {
   post = {},
   caption = true,
   eager = false,
+  loadImmediately = false,
   ratio = "",
   className = "",
   mode = "",
@@ -33,9 +34,9 @@ const figureClass = className || undefined;
         alt={alt}
         width={width}
         height={height}
-        loading={eager ? "eager" : "lazy"}
+        loading={eager || loadImmediately ? "eager" : "lazy"}
         decoding={eager ? "sync" : "async"}
-        fetchpriority={eager ? "high" : "auto"}
+        fetchpriority={eager ? "high" : loadImmediately ? "low" : "auto"}
         data-tripview-fallback="/assets/tripview-thumbnail-fallback.svg"
         data-tripview-alternates={alternatives.length ? JSON.stringify(alternatives) : undefined}
       />
